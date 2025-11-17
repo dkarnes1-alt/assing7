@@ -33,8 +33,10 @@ string formatTimeToAMPM(int hours, int minutes)
     DayAmPm = "PM";
     hours = hours % 12;
     answer= hours + ":" + minutes +' '+ DayAmPm;
+    cout<<answer;
     return answer;
   }
+  cout<<answer;
   answer= hours + ":" + minutes +' '+ DayAmPm;
   return answer;
 }
