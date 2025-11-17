@@ -28,8 +28,8 @@ using namespace std;
 string formatTimeToAMPM(int hours, int minutes)
 {
   string DayAmPm;
-  if(hours > 12){
-    
+  if(hours >= 12){
+
   }
 }
 
