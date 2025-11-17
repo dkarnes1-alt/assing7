@@ -51,8 +51,8 @@ string reformatTime(const string& time24){
   minutes=time24.substr(2,2);
   seconds=time24.substr(2,5);
   string answer=formatTimeToAMPM(hours,minutes);
-  answer=
-
+  answer=answer.insert(4,":"+seconds);
+  return answer;
 }
 
 //-----------------------------------------------------------------------------------
