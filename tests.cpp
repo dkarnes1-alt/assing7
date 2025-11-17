@@ -27,10 +27,13 @@ using namespace std;
 
 string formatTimeToAMPM(int hours, int minutes)
 {
-  string DayAmPm;
+  string DayAmPm = "AM";
   if(hours >= 12){
+DayAmPm = "PM";
+hours = hours % 12;
 
   }
+
 }
 
 
