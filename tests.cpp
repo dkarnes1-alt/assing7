@@ -44,6 +44,9 @@ string formatTimeToAMPM(int hours, int minutes)
 }
 
 string reformatTime(const string& time24){
+  size_t hours;
+  size_t minutes;
+  size_t seconds;
   
 }
 
