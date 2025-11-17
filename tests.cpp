@@ -50,6 +50,7 @@ string reformatTime(const string& time24){
   hours=time24.substr(2);
   minutes=time24.substr(2,2);
   seconds=time24.substr(2,5);
+  formatTimeToAMPM(hours,minutes)
 
 }
 
