@@ -48,9 +48,9 @@ string reformatTime(const string& time24)
   size_t hours;
   size_t minutes;
   size_t seconds;
-  hours = time24.substr(2);
-  minutes = time24.substr(2, 2);
-  seconds = time24.substr(2, 5);
+  // hours = time24.substr(2);
+  // minutes = time24.substr(2, 2);
+  // seconds = time24.substr(2, 5);
   string answer = formatTimeToAMPM(hours, minutes);
   answer = answer.insert(4, ":" + seconds);
   return answer;
