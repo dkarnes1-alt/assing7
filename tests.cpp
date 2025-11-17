@@ -32,7 +32,8 @@ string formatTimeToAMPM(int hours, int minutes)
   if(hours >= 12){
 DayAmPm = "PM";
 hours = hours % 12;
-answer = hours+=minutes+=DayAmPm;
+answer = hours;
+answer.append(minutes);
   }
 answer = hours+=minutes+=DayAmPm;
 }
