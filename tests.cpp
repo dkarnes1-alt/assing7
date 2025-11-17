@@ -33,25 +33,26 @@ string formatTimeToAMPM(int hours, int minutes)
     DayAmPm = "PM";
     hours = hours % 12;
     size_t hour = hours;
-    size_t minute=minutes;
-    answer= hour + ":" + minute +' '+ DayAmPm;
-    cout<<answer;
+    size_t minute = minutes;
+    answer = hour + ":" + minute + ' ' + DayAmPm;
+    cout << answer;
     return answer;
   }
-  cout<<answer;
-  answer= hours + ":" + minutes +' '+ DayAmPm;
+  cout << answer;
+  answer = hours + ":" + minutes + ' ' + DayAmPm;
   return answer;
 }
 
-string reformatTime(const string& time24){
+string reformatTime(const string& time24)
+{
   size_t hours;
   size_t minutes;
   size_t seconds;
-  hours=time24.substr(2);
-  minutes=time24.substr(2,2);
-  seconds=time24.substr(2,5);
-  string answer=formatTimeToAMPM(hours,minutes);
-  answer=answer.insert(4,":"+seconds);
+  hours = time24.substr(2);
+  minutes = time24.substr(2, 2);
+  seconds = time24.substr(2, 5);
+  string answer = formatTimeToAMPM(hours, minutes);
+  answer = answer.insert(4, ":" + seconds);
   return answer;
 }
 
