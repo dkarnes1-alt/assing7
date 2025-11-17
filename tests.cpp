@@ -29,15 +29,14 @@ string formatTimeToAMPM(int hours, int minutes)
 {
   string DayAmPm = "AM";
   string answer;
-  if(hours >= 12){
-DayAmPm = "PM";
-hours = hours % 12;
-answer = hours;
-answer.append(minutes);
+  if (hours >= 12) {
+    DayAmPm = "PM";
+    hours = hours % 12;
+    answer = hours;
+    answer.append(minutes);
   }
-answer = hours+=minutes+=DayAmPm;
+  answer = hours += minutes += DayAmPm;
 }
-
 
 // string reformatTime(const string& time24)
 
