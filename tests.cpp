@@ -32,7 +32,7 @@ string formatTimeToAMPM(int hours, int minutes)
   if (hours > 12) {
     DayAmPm = "PM";
     hours = hours % 12;
-    size_t hour = hours;
+    string hour = int.hours;
     size_t minute = minutes;
     answer = hour + ":" + minute + ' ' + DayAmPm;
     cout << answer;
