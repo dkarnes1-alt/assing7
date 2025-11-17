@@ -47,7 +47,7 @@ string reformatTime(const string& time24){
   size_t hours;
   size_t minutes;
   size_t seconds;
-  hours=time24 ;
+  hours=time24.;
 
 }
 
