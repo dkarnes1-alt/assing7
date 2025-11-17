@@ -29,7 +29,7 @@ string formatTimeToAMPM(int hours, int minutes)
 {
   string DayAmPm = "AM";
   string answer="";
-  if (hours >= 12) {
+  if (hours > 12) {
     DayAmPm = "PM";
     hours = hours % 12;
     size_t hour = hours;
