@@ -29,16 +29,18 @@ string formatTimeToAMPM(int hours, int minutes)
 {
   string DayAmPm = "AM";
   string answer = " ";
-  string hour = to_string(hours);
-  string minute = to_string(minutes);
+  
   if (hours > 12) {
     DayAmPm = "PM";
     hours = hours % 12;
-
+string hour = to_string(hours);
+  string minute = to_string(minutes);
     answer = hour + ":" + minute + ' ' + DayAmPm;
     cout << answer;
     return answer;
   }
+  string hour = to_string(hours);
+  string minute = to_string(minutes);
   cout << answer;
   answer = hours + ":" + minutes + ' ' + DayAmPm;
   return answer;
